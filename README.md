@@ -18,3 +18,19 @@
 
 ## Learning Resources
 * [How to write Makefile](https://github.com/riuandg5/learn-makefile) by Rishu Anand
+
+
+wert
+w
+wgt
+
+erwr
+gwrgh
+53eh
+e
+5uj
+45uir86o8ylu96p
+tuokloylotiu
+;uot
+;o
+o
